@@ -3,7 +3,7 @@ module github.com/Mnrikard/pasty
 go 1.26.0
 
 require (
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/spf13/cobra v1.10.2
 	github.com/tiagomelo/go-clipboard v0.1.2
 	github.com/yuin/gluare v0.0.0-20170607022532-d7c94f1a80ed
